@@ -19,3 +19,4 @@ class AssinaturaCanvas:
             img_array = np.array(canvas_result.image_data, dtype="uint8")
             return img_array
         return None
+        
